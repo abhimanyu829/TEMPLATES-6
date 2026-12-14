@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Interova is an interior architecture studio designing calm, tactile homes, hotels and workplaces across Europe and the Middle East.`,robots:`max-image-preview:large`,title:`Interova— Interior Architecture & Design`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};

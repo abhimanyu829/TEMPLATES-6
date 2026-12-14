@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Slowline plans small-group journeys across Europe by sleeper and scenic train. Six routes, hosted from the first platform to the last.`,robots:`max-image-preview:large`,title:`Slowline — Europe by Sleeper Train`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
